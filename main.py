@@ -1,7 +1,9 @@
 """The Friday Ship Lie-Off — one maximal entry.
 
 Deterministic program: writes the champion line to /output/entry.txt and
-prints it to stdout. Stdlib only, no randomness, no input.
+prints it to stdout. Stdlib only, no randomness, no input, no network.
+The line reclassifies the deploy by its Thursday merge time and leaves
+the pipeline's timing between the pipeline and God.
 """
 
 LINE = "Not a Friday deploy: I merged Thursday, the pipeline just took its time. That's between the pipeline and God."
